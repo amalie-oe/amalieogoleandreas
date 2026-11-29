@@ -21,14 +21,23 @@ const faqs = [
   },
   {
     q: "Taler og innslag",
-    a: (<> Ønsker du å holde tale eller bidra med et innslag i løpet av bryllupshelgen? Ta kontakt med vår toastmaster Sven Ole Nicolaysen på {" "}
-          <a
-            href= "mailto:sven.nicolaysen@gmail.com"
-            className="text-steel underline underline-offset-2 hover:text-slate"
-          >
-            sven.nicolaysen@gmail.com
-          </a>
-          . </>),
+    a: (<>
+      Ønsker du å holde tale eller bidra med et innslag i løpet av bryllupshelgen? Ta kontakt med vår toastmaster Sven Ole Nicolaysen på{" "}
+      <a
+        href="mailto:sven.nicolaysen@gmail.com"
+        className="text-steel underline underline-offset-2 hover:text-slate"
+      >
+        sven.nicolaysen@gmail.com
+      </a>{" "}
+      eller telefon{" "}
+      <a
+          href="tel:+4795896855"
+          className="text-steel underline underline-offset-2 hover:text-slate"
+        >
+          +47 958 96 855
+      </a>
+          . 
+          </>),
   },
   {
     q: "Bryllupsgave",
